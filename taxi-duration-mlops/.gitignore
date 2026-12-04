@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv
+.env
+.pytest_cache/
+
+# Data and models are produced by the DVC pipeline
+/data/*.parquet
+/models/model.joblib
+
+# Local MLflow tracking
+/mlruns/
+/mlartifacts/
+/mlflow.db*
+
+# API request log and Evidently reports
+/logs/
+/reports/

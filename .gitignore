@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Datasets
+/chest_xray/
+/COVID-19_Radiography_Dataset/
+/medical_tc_*.csv
+/energy_dataset.csv
+/weather_features.csv
+data-pipeline/data/
+
+# Training outputs
+/models/
+/results/
+/runs/
+/best_*_model.pth
+
+# Kaggle downloads
+/notebook*.ipynb
+/notebook*.log
+
+# OS
+.DS_Store

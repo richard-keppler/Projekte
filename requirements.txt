@@ -1,0 +1,21 @@
+# Dependencies for projects 1–4 (notebooks in the repository root)
+numpy
+pandas>=2.0
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+statsmodels
+tabulate
+pillow
+opencv-python
+albumentations
+tensorflow>=2.16
+torch
+transformers>=4.41
+accelerate
+tensorboard
+xgboost
+lightgbm
+optuna
+shap
